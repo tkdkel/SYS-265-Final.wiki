@@ -1,5 +1,5 @@
 # SYS-265-02 Final Project
-Kel, Josh, and Mark
+Team Gateway Blockers: Kel, Josh, and Mark
 
 ## Setting up the Machines
 * [Firewall](https://github.com/tkdkel/SYS-265-Final/wiki/Firewall-Setup)

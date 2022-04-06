@@ -8,3 +8,7 @@
 7. Set domain to gateway.local
 8. Set primary DNS to 8.8.8.8
 9. Test by pinging 10.0.5.2 and google.com
+
+### After Setup for mgmt
+1. Set DNS to dc1's IP (10.0.5.5)
+2. Join the gateway.local domain

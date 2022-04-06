@@ -1,4 +1,4 @@
-### W1 Setup
+### W1 and W2 Setup
 1. Login to champuser account
 2. Set IP to 10.0.5.100, subnet to /24, gateway to 10.0.5.2, and DNS to 10.0.5.2
 3. Rename the machine to w1-final

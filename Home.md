@@ -3,4 +3,4 @@ Kel, Josh, and Mark
 
 ## Setting up the Machines
 * [Firewall](https://github.com/tkdkel/SYS-265-Final/wiki/Firewall-Setup)
-* [Windows 1](https://github.com/tkdkel/SYS-265-Final/wiki/W1)
+* [Windows 1/2](https://github.com/tkdkel/SYS-265-Final/wiki/W1)

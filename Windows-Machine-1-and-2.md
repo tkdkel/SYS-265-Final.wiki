@@ -12,3 +12,13 @@
 ### After Setup for mgmt
 1. Set DNS to dc1's IP (10.0.5.5)
 2. Join the gateway.local domain
+
+### After Setting up dhcp1
+1. SSH into dhcp:
+```
+ssh Administrator@dhcp1-final
+```
+2. Install Tree:
+```
+sudo yum install -y tree
+```

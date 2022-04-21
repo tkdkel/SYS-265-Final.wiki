@@ -1,6 +1,6 @@
 |Requirenment|Description|Test|
 |---|---|---|
-| 1  | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.  | [1](https://prnt.sc/dY2O2FssTco_)  |
+| 1  | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.  | [1](https://prnt.sc/dY2O2FssTco_), [2](https://prnt.sc/yEPkUE44iYfv)  |
 | 1.1  | Derived - Connectivity Testing for Milestone 1. W1, W2, and MGMT1 should be able to get to internet resources via fw1 by Name and IP Address  |   |
 | 2  |  DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1. |   |
 | 3  |  MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. |   |

@@ -13,11 +13,5 @@
 | 10  | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.  |   |
 | 11  | Use Ansible to install an apt-package.  |   |
 | 12  |  Use Ansible to install a yum package. |   |
-| 13  | Use Ansible to add a new Linux local user can be an SSH user or one with a password.
-  |   |
-| 14  |  Use Ansible to add a new Windows domain user.
- |   |
-| 15  |   |   |
-| 16  |   |   |
-| 17  |   |   |
-| 18  |   |   |
+| 13  | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | |
+| 14  |  Use Ansible to add a new Windows domain user. | |

@@ -26,6 +26,19 @@ firewall-cmd --list-all
 ```
 
 * Set up DHCPD Configuration File
+```
+#
+# DHCP Server Configuration file.
+#   see /usr/share/doc/dhcp*/dhcpd.conf.example
+#   see dhcpd.conf(5) man page
+#
+subnet 10.0.5.0 netmask 255.255.255.0 {
+        option routers 10.0.5.2;
+        option subnet-mask 255.255.255.0;
+        option domain-name "gateway.local";
+        option domain-name-servers 10.0.5.5;
+        range 10.0.5.100 10.0.5.200;
+}
+```
 
-![Screenshot 2022-04-26 134028](https://user-images.githubusercontent.com/71039974/165360148-cc273c1f-cc31-47b2-bbf7-fc481b05aadd.png)
 

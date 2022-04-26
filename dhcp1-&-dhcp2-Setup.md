@@ -1,12 +1,12 @@
-## Dhcp 1 Setup
+## Dhcp 1 & 2 Setup
 * Open configuration:
 ```
 nmtui
 ```
-* Set IP to 10.0.5.3/24
+* Set IP to 10.0.5.3/24 (Dhcp1) & 10.0.5.152 (Dhcp2)
 * Set gateway to 10.0.5.2
 * Set DNS to 10.0.5.5
-* Join gateway.local and rename to dhcp1-final
+* Join gateway.local and rename to dhcp1-final & dhcp2-final
 * Add Administrator user and change password:
 ```
 adduser Administrator

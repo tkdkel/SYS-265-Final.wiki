@@ -17,6 +17,14 @@ passwd Administrator
 usermod -aG wheel Administrator
 ```
 * Add dhcp1 to DNS records
+* Allow Dhcp to pass through firewall
+```
+firewall-cmd --list-all
+firewall-cmd --add-service=dhcp --permanent
+firewall-cmd --reload
+firewall-cmd --list-all
+```
+
 * Set up DHCPD Configuration File
 
 ![Screenshot 2022-04-26 134028](https://user-images.githubusercontent.com/71039974/165360148-cc273c1f-cc31-47b2-bbf7-fc481b05aadd.png)

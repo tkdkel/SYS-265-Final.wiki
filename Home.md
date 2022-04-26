@@ -1,4 +1,4 @@
-# SYS-265-02 Final Project
+# **SYS-265-02 Final Project**
 Team Gateway Blockers: Kel, Josh, and Mark
 
 ## Setting up the Machines

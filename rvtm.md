@@ -9,7 +9,7 @@
 | 6  | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).  |   |
 | 7  | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)  |   |
 | 8  | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [1](https://prnt.sc/rdlsg6Ij9ees), [2](https://prnt.sc/vrcIaHuYd3W4) |
-| 9  | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.  |   |
+| 9  | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.  | [1](https://prnt.sc/cC-7ZWyY7RWL), [2](https://prnt.sc/CUd5vJ7ILfEF), [3](https://prnt.sc/HwTeCM3dcspu) |
 | 10  | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.  |   |
 | 11  | Use Ansible to install an apt-package.  |   |
 | 12  |  Use Ansible to install a yum package. |   |

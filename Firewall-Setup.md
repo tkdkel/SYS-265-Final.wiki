@@ -1,9 +1,8 @@
 ### Firewall Setup
 
-1. Set WAN to em0 and LAN to em1
-2. Set WAN IP to 10.0.17.210 and LAN to 10.0.17.2
-3. Both subnets are /24
-4. Ping Google to test connection
+* Set WAN to em0 and LAN to em1
+* Set WAN IP to 10.0.17.210 and LAN to 10.0.17.2
+* Both subnets are /24
 
 ```
  WAN (wan)     -> em0     -> v4: 10.0.17.210/24
@@ -19,6 +18,9 @@
  7) Ping host                       16) Restart PHP-FPM
  8) Shell
 ```
+* Ping Google to test connection 
+
+![test](https://user-images.githubusercontent.com/71039974/166161943-1fab1e8b-ae4e-4d1a-91f6-9c1c750b64c3.png)
 ### Web Configuration
 
 * Hostname FW1

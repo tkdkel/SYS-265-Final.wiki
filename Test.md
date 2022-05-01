@@ -50,7 +50,11 @@
 ![s11](https://user-images.githubusercontent.com/71039974/166163514-8028fc7e-ff8a-4f73-b655-26220260d3f5.png)
 ![s12](https://user-images.githubusercontent.com/71039974/166163517-79c8bff9-299c-4307-8e95-be7aacb5da34.png)
 
-# Test 10 -
+# Test 10 - Group Policy W1 & W2 Homedir to DFS share
+
+**Results**
+
+![s13](https://user-images.githubusercontent.com/71039974/166165434-d2db1832-65b4-4ec5-b19a-3da17f1ed29d.png)
 
 # Test 11 - 
 

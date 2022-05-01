@@ -77,3 +77,6 @@ gateway.local
   login-policy: allow-realm-logins
 ```
 
+## Troubleshooting Tips
+
+* If you recieve error in joining the Domain then make sure that you have all required packages installed. It is usually the samba-common-tools **or** samba-common-bin

@@ -43,3 +43,9 @@ gateway.local
   login-policy: allow-realm-logins
 ```
  
+# Ansible
+
+* To install Ansible run 
+```
+sudo apt isntall ansible sshpass python3-paramiko
+```

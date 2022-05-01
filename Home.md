@@ -16,7 +16,7 @@ This is our groups documentation on our Final Project for SYS-265-02
 |[DHCP01](https://github.com/tkdkel/SYS-265-Final/wiki/dhcp1-&-dhcp2-Setup)| 10.0.5.3   |  Centos 7 DHCP Server |
 |[DHCP02](https://github.com/tkdkel/SYS-265-Final/wiki/dhcp1-&-dhcp2-Setup)| 10.0.5.152 |  Centos 7 DHCP Server |
 |[[DOCKER]]| 10.0.5.151 |  Ubuntu Docker Server |
-|[MGMT01](https://github.com/tkdkel/SYS-265-Final/wiki/Mgmt-1-and-2)| 10.0.5.10  |  Server GUI Domain Administration |
+|[MGMT01](https://github.com/tkdkel/SYS-265-Final/wiki/Mgmt-1)| 10.0.5.10  |  Server GUI Domain Administration |
 |[[MGMT02]]| 10.0.5.101 |  Ubuntu Ansible Controller |
 | [[UTIL]] | 10.0.5.100 |  Centos 7 Application Server |
 | [W1](https://github.com/tkdkel/SYS-265-Final/wiki/Windows-Machine-1-and-2)   | 10.0.5.154 |  Windows Workstation |

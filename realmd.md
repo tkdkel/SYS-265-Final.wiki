@@ -60,7 +60,6 @@ realm list
 ```
 **Output:**
 ```
-```
 gateway.local
   type: kerberos
   realm-name: GATEWAY.LOCAL

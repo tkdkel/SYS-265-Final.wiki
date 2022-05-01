@@ -1,6 +1,6 @@
 ### Mgmt 1 and 2 Setup
 
-1. Set IP to 10.0.5.10 (10.0.5.11 for mgmt2)
+1. Set IP to 10.0.5.10 (10.0.5.101 for mgmt2)
 2. Set subnet to /24
 3. Set gateway to 10.0.5.2
 4. Set DNS to 10.0.5.5

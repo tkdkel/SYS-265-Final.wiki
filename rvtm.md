@@ -10,7 +10,7 @@
 | 7  | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)  |   |
 | 8  | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [1](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-8---group-policy-rdp), [2](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-8---group-policy-rdp) |
 | 9  | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.  | [1](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-9---group-policy-wallpaper), [2](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-9---group-policy-wallpaper), [3](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-9---group-policy-wallpaper) |
-| 10  | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.  |  [1](https://prnt.sc/Hr9B62lN6je1) |
+| 10  | Create a Domain Group policy that moves W1 and W2 user profiles and home directories to a DFS share.  |  [1](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-10---group-policy-w1--w2-homedir-to-dfs-share) |
 | 11  | Use Ansible to install an apt-package.  |   |
 | 12  |  Use Ansible to install a yum package. |   |
 | 13  | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | |

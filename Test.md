@@ -1,0 +1,61 @@
+# Tests for RVTM SYS-265-02
+
+# Test 1 - Active Directory Redundancy
+
+**Results**
+
+![s1](https://user-images.githubusercontent.com/71039974/166163120-fca97863-4748-4c0a-9e00-1adfe0e91488.png)
+![s2](https://user-images.githubusercontent.com/71039974/166163130-16b06134-7bdf-4f52-bb7b-f6de8b388e0a.png)
+![s3](https://user-images.githubusercontent.com/71039974/166163132-aedf868b-29de-4f2b-9801-c39944e7849c.png)
+![s4](https://user-images.githubusercontent.com/71039974/166163135-5d3e5933-9c97-4ee4-927a-63e28c96c4b1.png)
+
+# Test 1.1 - Derived
+
+**Results**
+
+![s5](https://user-images.githubusercontent.com/71039974/166163248-d2cdedd3-ecd8-4115-a5de-4cf52a2faaf9.png)
+
+# Test 2 - DHCP + Redundancy
+
+**Results**
+
+![s6](https://user-images.githubusercontent.com/71039974/166163263-a20fd823-5218-4e58-b5a0-fd146af27391.png)
+
+# Test 3 -
+
+# Test 4 -
+
+# Test 5 - Active Directory Infrastructure
+
+**Results**
+
+![s7](https://user-images.githubusercontent.com/71039974/166163389-70ed06b0-9106-4a60-bfdb-32b163de8ddf.png)
+
+# Test 6 -
+
+# Test 7 -
+
+# Test 8 - Group Policy RDP
+
+**Results**
+
+![s8](https://user-images.githubusercontent.com/71039974/166163436-79403989-a1bb-40b8-b350-8eaef80b7c6b.png)
+![s9](https://user-images.githubusercontent.com/71039974/166163439-81b1827c-3be1-4d45-a34d-cdb28d61e8a5.png)
+
+# Test 9 - Group Policy Wallpaper
+
+**Results**
+
+![s10](https://user-images.githubusercontent.com/71039974/166163512-cf217347-94ce-46fa-9db8-0b294bee767e.png)
+![s11](https://user-images.githubusercontent.com/71039974/166163514-8028fc7e-ff8a-4f73-b655-26220260d3f5.png)
+![s12](https://user-images.githubusercontent.com/71039974/166163517-79c8bff9-299c-4307-8e95-be7aacb5da34.png)
+
+# Test 10 -
+
+# Test 11 - 
+
+# Test 12 -
+
+# Test 13 - 
+
+# test 14 -

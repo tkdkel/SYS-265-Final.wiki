@@ -47,5 +47,5 @@ gateway.local
 
 * To install Ansible run 
 ```
-sudo apt isntall ansible sshpass python3-paramiko
+sudo apt install ansible sshpass python3-paramiko
 ```

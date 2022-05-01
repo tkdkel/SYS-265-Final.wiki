@@ -26,6 +26,10 @@ This is our groups documentation on our Final Project for SYS-265-02
 
 * [RVTM](https://github.com/tkdkel/SYS-265-Final/wiki/rvtm)
 
+## Realmd Configuration
+
+* [[realmd]]
+
 ## Network Diagram PlainText UML
 
 * [[Network Diagram UML]]

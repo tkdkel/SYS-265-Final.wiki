@@ -14,6 +14,7 @@ useradd controller
 ```
 usermod -aG sudo champuser
 ```
+## Joining MGMT02 to Domain
 
 * added MGMT2 to windows domain using **realmd**
 ```

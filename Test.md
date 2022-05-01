@@ -54,7 +54,12 @@
 
 # Test 11 - 
 
-# Test 12 -
+# Test 12 - Ansible yum package
+
+**Results**
+
+![ansible12](https://user-images.githubusercontent.com/71039974/166165326-808069bf-3610-4947-ae60-c5571ce4674d.png)
+![ansible12-1](https://user-images.githubusercontent.com/71039974/166165329-f2e2acf5-0438-4ad2-9489-7cec1c107629.png)
 
 # Test 13 - 
 

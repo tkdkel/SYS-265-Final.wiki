@@ -29,7 +29,7 @@ Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 Install-ADDSForest -DomainName gateway.local
 ```
 
-## DNS OConfiguration 
+## DNS Configuration 
 
 * A or AAAA record
 

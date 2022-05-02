@@ -49,3 +49,61 @@ gateway.local
 ```
 sudo apt install ansible sshpass python3-paramiko
 ```
+
+* To set up access to other machines first we have to generate keys and enter credentials when prompt
+```
+ssh-keygen -t rsa -b 4096
+```
+
+
+* Then push the key towards desired nodes to manage
+```
+ssh-copy-id remote-user@hostname (OR just hostname)
+```
+
+* In order for Asnible to work it must have a passwordless SSH login
+
+## Passwordless SSH
+
+* To disable passwordless Authentication run and edit:
+```
+sudo nano /etc/ssh/sshd_config
+```
+* Find the following line
+```
+#PasswordAuthentication yes
+```
+* Change it to: ```PasswordAuthentication no```
+
+* Find the next line
+```
+ChallengeResponseAuthentication yes
+```
+* Change it to: ```ChallengeResponseAuthentication no```
+
+* Then restart ssh services 
+
+* **Ubuntu**
+```
+sudo systemctl restart ssh
+```
+
+* **Centos 7**
+```
+sudo systemctl restart sshd
+```
+
+## Configuring Sudo access for Ansible
+
+For Ansible to have Sudo access in order to run and install packages first we must configure which users have sudo access
+
+* First create a file named sudo within the sudoers.d/ directory
+```
+sudo nano /etc/sudoers.d/sudo
+```
+
+* Type the following for sudo access on desired user
+```
+USERHERE     ALL=(ALL)     NOPASSWD: ALL
+```
+

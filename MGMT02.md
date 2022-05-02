@@ -107,3 +107,33 @@ sudo nano /etc/sudoers.d/sudo
 USERHERE     ALL=(ALL)     NOPASSWD: ALL
 ```
 
+Now we are ready for Ansible
+
+## Ansible
+
+First we must configure the hosts for Ansible to manage
+
+* Edit hosts file 
+```
+sudo nano /etc/ansible/hosts
+```
+
+* Scroll all the way to the bottom and enter the follwoing:
+```
+[Linux]
+dhcp1-final
+dhcp2-final
+util-final
+docker-final
+```
+
+* Now we can test connectivity 
+```
+ansible linux -m ping
+```
+
+* **Output**
+
+![green](https://user-images.githubusercontent.com/71039974/166190944-9d71f448-d3b9-4770-819c-dec81edd7400.png)
+
+Now we can use Ansible to automate any tasks

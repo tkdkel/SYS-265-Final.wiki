@@ -15,7 +15,7 @@
 ![mm](https://user-images.githubusercontent.com/71039974/166187633-8e767af2-821c-4b76-a336-6b4efee36ba3.png)
 
 
-* Create DNS records
+* Create DNS records (Domain Controller's)
 
 * A or AAAA Records
 

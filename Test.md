@@ -35,7 +35,7 @@
 
 * Testing connectivity with Util
 
-![util](https://user-images.githubusercontent.com/71039974/166171106-997ab418-fedc-431b-bbd5-1aff606fd171.png)
+![green](https://user-images.githubusercontent.com/71039974/166173000-f423aa34-d5b0-48d8-b981-3ff837c5d9f1.png)
 
 * Configured yaml file named **nmap.yml**
 

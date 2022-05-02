@@ -13,5 +13,5 @@
 | 10  | Create a Domain Group Policy that moves W1 and W2 user profiles and home directories to a DFS share.  |  [1](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-10---group-policy-w1--w2-homedir-to-dfs-share) |
 | 11  | Use Ansible to install an apt-package.  |   |
 | 12  |  Use Ansible to install a yum package. | [1](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-12---ansible-yum-package) |
-| 13  | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | |
+| 13  | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [1](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-13---ansible-new-user) |
 | 14  |  Use Ansible to add a new Windows domain user. | |

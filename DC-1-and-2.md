@@ -28,3 +28,15 @@ Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 ```
 Install-ADDSForest -DomainName gateway.local
 ```
+
+## DNS OConfiguration 
+
+* A or AAAA record
+
+![dns](https://user-images.githubusercontent.com/71039974/166188219-2256b11b-dca5-4c4b-a3d2-f9dfebbe266b.png)
+
+* PTR Record
+
+![ddns](https://user-images.githubusercontent.com/71039974/166188238-dfe18e74-783c-42fa-b6b2-85cb96931afa.png)
+
+

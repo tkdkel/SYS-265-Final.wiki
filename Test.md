@@ -21,7 +21,7 @@
 
 ![s6](https://user-images.githubusercontent.com/71039974/166163263-a20fd823-5218-4e58-b5a0-fd146af27391.png)
 
-# Test 3 - Anisble Controll
+# Test 3 - Anisble Control
 
 **Results**
 

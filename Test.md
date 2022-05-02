@@ -57,7 +57,21 @@
 
 # Test 6 -
 
-# Test 7 -
+# Test 7 - Docker & Wiki
+
+**Results**
+
+* Docker Installed
+
+![docky](https://user-images.githubusercontent.com/71039974/166180691-abd03389-2d72-4772-b7e8-0976bf51368b.png)
+
+* Next Cloud installation 
+
+![docker](https://user-images.githubusercontent.com/71039974/166180725-2c7f1ff4-1876-406b-a206-4c6c9f225d7a.png)
+
+![cloud](https://user-images.githubusercontent.com/71039974/166180747-25e49873-5ef4-49ab-9701-1099138c9eee.png)
+
+![cloudd](https://user-images.githubusercontent.com/71039974/166180754-8b97a34f-d472-4542-b686-57a07da74f09.png)
 
 # Test 8 - Group Policy RDP
 

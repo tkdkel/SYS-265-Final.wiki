@@ -99,6 +99,17 @@
 ![ansible12](https://user-images.githubusercontent.com/71039974/166165326-808069bf-3610-4947-ae60-c5571ce4674d.png)
 ![ansible12-1](https://user-images.githubusercontent.com/71039974/166165329-f2e2acf5-0438-4ad2-9489-7cec1c107629.png)
 
-# Test 13 - 
+# Test 13 - Ansible New User
+
+**Results**
+
+* Created new user with Ansible command named "eva"
+
+![eva](https://user-images.githubusercontent.com/71039974/166173956-6c7979ea-5a18-428f-8cb1-3604e2e79ecd.png)
+
+* SSH into new user 
+
+![evaa](https://user-images.githubusercontent.com/71039974/166173970-a831cdf2-95c8-42a2-b5c5-809e7f982bc1.png)
+
 
 # Test 14 -

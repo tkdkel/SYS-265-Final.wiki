@@ -55,7 +55,21 @@
 
 ![s7](https://user-images.githubusercontent.com/71039974/166163389-70ed06b0-9106-4a60-bfdb-32b163de8ddf.png)
 
-# Test 6 -
+# Test 6 - Linux Admins
+
+**Results**
+
+* Creating Linux Admins Security Group
+
+![s](https://user-images.githubusercontent.com/71039974/166185049-3664f9e7-d7b6-44e6-b3fe-3f4572531666.png)
+
+* Sudo to Root for Dhcp1-final
+
+![6](https://user-images.githubusercontent.com/71039974/166185065-2f6f0958-8ef9-4335-bfd8-ef28f10295ae.png)
+
+* Sudo to Root for Dchp2-final
+
+![66](https://user-images.githubusercontent.com/71039974/166185069-7b285594-03f4-4e66-a154-5b1b8d6f6fd0.png)
 
 # Test 7 - Docker & Wiki
 

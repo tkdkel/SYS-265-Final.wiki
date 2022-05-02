@@ -12,6 +12,6 @@
 | 9  | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.  | [1](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-9---group-policy-wallpaper), [2](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-9---group-policy-wallpaper), [3](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-9---group-policy-wallpaper) |
 | 10  | Create a Domain Group Policy that moves W1 and W2 user profiles and home directories to a DFS share.  |  [1](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-10---group-policy-w1--w2-homedir-to-dfs-share) |
 | 11  | Use Ansible to install an apt-package.  |   |
-| 12  |  Use Ansible to install a yum package. |   |
+| 12  |  Use Ansible to install a yum package. | [1](https://github.com/tkdkel/SYS-265-Final/wiki/Test#test-12---ansible-yum-package) |
 | 13  | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | |
 | 14  |  Use Ansible to add a new Windows domain user. | |

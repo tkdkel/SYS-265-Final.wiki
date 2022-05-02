@@ -21,7 +21,13 @@
 
 ![s6](https://user-images.githubusercontent.com/71039974/166163263-a20fd823-5218-4e58-b5a0-fd146af27391.png)
 
-# Test 3 -
+# Test 3 - Anisble Controll
+
+**Results**
+
+* Ansible can manage all the linux machines within gateway.local
+
+![ansi](https://user-images.githubusercontent.com/71039974/166171801-5211ee1f-4009-4fb9-b74c-22e9763ad83d.png)
 
 # Test 4 - New Util Package
 

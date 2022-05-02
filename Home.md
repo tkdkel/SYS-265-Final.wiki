@@ -11,8 +11,8 @@ This is our groups documentation on our Final Project for SYS-265-02
 | [FW01](https://github.com/tkdkel/SYS-265-Final/wiki/Firewall-Setup) |  10.0.5.2  |  Pfsense Firewall  |
 | [DC01](https://github.com/tkdkel/SYS-265-Final/wiki/DC-1-and-2) |  10.0.5.5  |  Server Core Domain Controller) |
 | [DC02](https://github.com/tkdkel/SYS-265-Final/wiki/DC-1-and-2) |  10.0.5.6  |  Server Core Domain Controller |
-| [[DFS01]]| 10.0.5.150 |  Server Core File Server  |
-| [[DFS02]]| 10.0.5.156 |  Server Core File Server  |
+| [DFS01](https://github.com/tkdkel/SYS-265-Final/wiki/DFS01-&-DFS02)| 10.0.5.150 |  Server Core File Server  |
+| [DFS02](https://github.com/tkdkel/SYS-265-Final/wiki/DFS01-&-DFS02)| 10.0.5.156 |  Server Core File Server  |
 |[DHCP01](https://github.com/tkdkel/SYS-265-Final/wiki/dhcp1-&-dhcp2-Setup)| 10.0.5.3   |  Centos 7 DHCP Server |
 |[DHCP02](https://github.com/tkdkel/SYS-265-Final/wiki/dhcp1-&-dhcp2-Setup)| 10.0.5.152 |  Centos 7 DHCP Server |
 |[[DOCKER]]| 10.0.5.151 |  Ubuntu Docker Server |

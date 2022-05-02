@@ -19,7 +19,9 @@ nwdiag {
       DC01[address = "10.0.5.5"];
       DC03[address = "10.0.5.6"];
       Dhcp01[address = "10.0.5.3"];
+      Dhcp02[address = "10.0.5.152"];
       Dfs01[address = "10.0.5.150"];
+      Dfs02[address = "10.0.5.156"];
       Mgmt01[address = "10.0.5.10"];
       Mgmt02[address = "10.0.5.153"];
       Docker[address = "10.0.5.151"];
@@ -28,10 +30,9 @@ nwdiag {
     group db {
       color = "skyblue";
       description = "Team 10 Machines!";
-      Wks01 [address = "10.0.5.100", description = "Wks01-team10\n OS_Windows_10"]
-      Wks02 [address = "10.0.5.101", description = "Wks02-team10\n OS_Windows_10"]
-      Docker[address = "10.0.5.151", description = "Docker-team10\n OS_Ubuntu"]
-      Util[address = "10.0.5.100", description = "Util-team10\n OS_Cent7"]
+      Wks01 [address = "10.0.5.100", description = "Wks01-final\n OS_Windows_10\n Windows Workstation"]
+      Wks02 [address = "10.0.5.101", description = "Wks02-final\n OS_Windows_10\n Windows Workstation"]
+      Util[address = "10.0.5.100", description = "Util-final\n OS_Cent7\n nmap"]
       }
     }
       color = "black";
@@ -39,10 +40,13 @@ nwdiag {
     group db {
       color = "orange"
       description = "Team 10 Servers!"
-      DC01 [address = "10.0.5.5", description = "DC01-team10\n OS_Server_Core"]
-      DC03 [address = "10.0.5.6", description = "DC03-team10\n OS_Server_Core"]
-      Dhcp01 [address = "10.0.5.3", description = "Dhcp01-team10\n OS_Cent7"]
-      Dfs01 [address = "10.0.5.150", description = "Dfs01-team10\n OS_Server_Core"]
+      DC01 [address = "10.0.5.5", description = "DC01-final\n OS_Server_Core\n ADDS & DNS"]
+      DC03 [address = "10.0.5.6", description = "DC03-final\n OS_Server_Core\n ADDS & DNS"]
+      Dhcp01 [address = "10.0.5.3", description = "Dhcp01-final\n OS_Cent7\n DHCP"]
+      Dhcp02 [address = "10.0.5.152", description = "Dhcp02-final\n OS_Cent7\n DHCP"]
+      Dfs01 [address = "10.0.5.150", description = "Dfs01-final\n OS_Server_Core\n File Share"]
+      Dfs02 [address = "10.0.5.156", description = "Dfs02-final\n OS_Server_Core\n File Share"]
+      Docker[address = "10.0.5.151", description = "Docker-final\n OS_Ubuntu\n Docker - NextCloud"]
   }
 }
       color = "black";
@@ -51,8 +55,8 @@ nwdiag {
     group db {
       color = "teal"
       description = "Back End management of all the servers and services available"
-      Mgmt01 [address = "10.0.5.10", description = "Mgmt01-team10\n OS_Server"]
-      Mgmt02 [address = "10.0.5.153", description = "Mgmt02-team10\n OS_Ubuntu"]
+      Mgmt01 [address = "10.0.5.10", description = "Mgmt01-final\n OS_Server\n Server Manager"]
+      Mgmt02 [address = "10.0.5.153", description = "Mgmt02-gateway\n OS_Ubuntu\n Ansible"]
       }
 @enduml
 ```

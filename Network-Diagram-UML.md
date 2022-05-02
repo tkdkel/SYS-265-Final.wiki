@@ -4,7 +4,7 @@ You can view the code output by pasting the code into **https://www.planttext.co
 @startuml
 
 
-title SY5265 Final Project Network Diagram - Milestone-01\n-Team: TEAM 10 Spring ‘22
+title SY5265 Final Project Network Diagram - Final\n-Team: TEAM 10 Spring ‘22
 
 nwdiag {
   

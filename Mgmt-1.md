@@ -17,6 +17,11 @@
 
 * Create DNS records
 
+* A or AAAA Records
+
 ![dns](https://user-images.githubusercontent.com/71039974/166187678-9cff5d73-512b-42b5-a97c-226296b4ead4.png)
 
+* PTR Records
+
+![ddns](https://user-images.githubusercontent.com/71039974/166187910-9cb85900-15e5-4f48-b7f7-eae40c9b206e.png)
 

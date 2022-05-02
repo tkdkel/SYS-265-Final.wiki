@@ -27,11 +27,19 @@
 
 **Results**
 
+* Testing connectivity with Util
+
 ![util](https://user-images.githubusercontent.com/71039974/166171106-997ab418-fedc-431b-bbd5-1aff606fd171.png)
+
+* Configured yaml file named **nmap.yml**
 
 ![nmapp](https://user-images.githubusercontent.com/71039974/166171088-5281f854-00d2-44d4-8106-fb0b2afb93b0.png)
 
+* Executing nmap.yml via ansible-playbook command
+
 ![utill2](https://user-images.githubusercontent.com/71039974/166171115-c7863c89-4bc6-4297-9b48-bc7268e3f7eb.png)
+
+* Running Nmap command to scan mgmt02-gateway for ports
 
 ![utilll](https://user-images.githubusercontent.com/71039974/166171124-cfaac2c9-f1a1-4e73-86c3-446211866ed3.png)
 

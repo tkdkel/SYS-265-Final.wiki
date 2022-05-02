@@ -27,7 +27,7 @@
 
 * Ansible can manage all the linux machines within gateway.local
 
-![ansi](https://user-images.githubusercontent.com/71039974/166171801-5211ee1f-4009-4fb9-b74c-22e9763ad83d.png)
+![green](https://user-images.githubusercontent.com/71039974/166173000-f423aa34-d5b0-48d8-b981-3ff837c5d9f1.png)
 
 # Test 4 - New Util Package
 

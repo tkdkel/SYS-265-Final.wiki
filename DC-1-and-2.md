@@ -13,6 +13,7 @@ sconfig
 ![d](https://user-images.githubusercontent.com/71039974/166187145-724e7ef0-6daa-4033-a6cc-9301c3cc6a08.png)
 
 * (the virtual machine is named dc3 but dc3 is dc2 for context)
+
 ![dd](https://user-images.githubusercontent.com/71039974/166187298-76d4e5c4-91b8-401c-ad19-a6aa70d58a74.png)
 
 * Exit to command line and invoke powershell:
